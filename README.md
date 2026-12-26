@@ -61,4 +61,4 @@ Original solutions and other original contributions in this repository are separ
 
 ## Independence
 
-This is an independent community project. It is not affiliated with, sponsored by, or endorsed by freeCodeCamp. freeCodeCamp and its curriculum are credited here as the source of the adapted review material.
+This is an independent community project. It is not affiliated with, sponsored by, or endorsed by freeCodeCamp. freeCodeCamp and its curriculum are credited here as the source of the adapted review material. All projects were independently produced by Boipelo Segopa.  
